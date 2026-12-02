@@ -18,6 +18,12 @@ BOARD_VENDOR_KERNEL_MODULES_LOAD += \
 	cs35l43_dlkm.ko \
 	synaptics_tcm2.ko
 
+BOARD_VENDOR_RAMDISK_RECOVERY_KERNEL_MODULES_LOAD += \
+    synaptics_tcm2.ko
+
+BOOT_KERNEL_MODULES += \
+    synaptics_tcm2.ko
+
 # Properties
 TARGET_ODM_PROP += $(DEVICE_PATH)/configs/properties/odm.prop
 TARGET_VENDOR_PROP += $(DEVICE_PATH)/configs/properties/vendor.prop

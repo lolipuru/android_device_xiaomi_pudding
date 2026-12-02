@@ -29,7 +29,7 @@ PRODUCT_PACKAGES += \
 PRODUCT_PACKAGES += \
     ApertureOverlayPudding \
     FrameworksResPudding \
-    NfcOverlayMyron \
+    NfcOverlayPudding \
     PuddingEuiccOverlay \
     SettingsOverlayPudding \
     SettingsProviderOverlayPudding \

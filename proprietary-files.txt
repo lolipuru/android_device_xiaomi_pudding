@@ -1671,6 +1671,16 @@ odm/firmware/synaptics_spi_pudding.img
 odm/firmware/pudding_syna_thp_config.ini
 odm/firmware/pudding_test_limits_S3910P.csv
 
+# Touchscreen
+odm/bin/toucheventcheck::recovery/root/vendor/bin/toucheventcheck;MAKE_COPY_RULE_ONLY
+odm/firmware/pudding_syna_thp_config.ini:recovery/root/lib/firmware/pudding_syna_thp_config.ini
+odm/firmware/pudding_test_limits_S3910P.csv:recovery/root/lib/firmware/pudding_test_limits_S3910P.csv
+odm/firmware/synaptics_spi_pudding.img:recovery/root/lib/firmware/synaptics_spi_pudding.img
+odm/lib64/libtouchreport_alg.so:recovery/root/vendor/odm/lib64/libtouchreport_alg.so;MAKE_COPY_RULE_ONLY
+odm/lib64/libtouchreport_hal.so:recovery/root/vendor/odm/lib64/libtouchreport_hal.so;MAKE_COPY_RULE_ONLY
+odm/lib64/libtouchreport_sensor.so:recovery/root/vendor/odm/lib64/libtouchreport_sensor.so;MAKE_COPY_RULE_ONLY
+odm/lib64/libtouchreport.so:recovery/root/vendor/odm/lib64/libtouchreport.so;MAKE_COPY_RULE_ONLY
+
 # Thermal config
 odm/etc/thermal-4k.conf
 odm/etc/thermal-arvr.conf
