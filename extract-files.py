@@ -30,7 +30,26 @@ lib_fixups: lib_fixups_user_type = {
     **lib_fixups,
 }
 
+thales_libraries = (
+    'lib_android_keymaster_keymint_utils_V3',
+    'libcppbor',
+    'libcppbor_external',
+    'libcppcose_rkp',
+    'libkeymaster_messages',
+    'libkeymaster_portable',
+    'libsoft_attestation_cert',
+)
+
+thales_keymint_fixup = blob_fixup()
+for library in thales_libraries:
+    thales_keymint_fixup.replace_needed(f'{library}.so', f'{library}_prebuilt.so')
+
 blob_fixups: blob_fixups_user_type = {
+    (
+        'odm/bin/hw/android.hardware.security.keymint-service.strongbox-thales',
+        'odm/lib64/libjc_keymint-thales.so',
+        *(f'vendor/lib64/{library}_prebuilt.so' for library in thales_libraries),
+    ): thales_keymint_fixup,
 'odm/bin/hw/vendor.xiaomi.sensor.citsensorservice.aidl': blob_fixup()
         .replace_needed('libtinyxml2.so', 'libtinyxml2-v36.so')
         .replace_needed('android.hardware.graphics.common-V6-ndk.so',

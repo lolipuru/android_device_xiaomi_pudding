@@ -1574,6 +1574,25 @@ odm/lib64/libqc_hal.so
 # Kernel
 vendor/bin/init.kernel.post_boot-memory.sh
 
+# keymint
+odm/bin/hw/android.hardware.security.keymint-service.strongbox-thales
+odm/etc/init/android.hardware.security.keymint-service.strongbox-thales.rc
+odm/etc/permissions/android.hardware.strongbox_keystore-thales.xml
+odm/etc/st54l_conf.txt
+odm/etc/vintf/manifest/android.hardware.security.keymint-service.strongbox-thales.xml
+odm/etc/vintf/manifest/android.hardware.security.sharedsecret-service.strongbox-thales.xml
+odm/firmware/st54l_fw.bin
+odm/lib64/libjc_keymint-thales.so
+odm/lib64/libjc_keymint_transport-thales.so
+odm/lib64/vendor.xiaomi.hardware.miauthsecretd-V1-ndk.so
+vendor/lib64/lib_android_keymaster_keymint_utils_V3.so:vendor/lib64/lib_android_keymaster_keymint_utils_V3_prebuilt.so;FIX_SONAME
+vendor/lib64/libcppbor.so:vendor/lib64/libcppbor_prebuilt.so;FIX_SONAME
+vendor/lib64/libcppbor_external.so:vendor/lib64/libcppbor_external_prebuilt.so;FIX_SONAME
+vendor/lib64/libcppcose_rkp.so:vendor/lib64/libcppcose_rkp_prebuilt.so;FIX_SONAME
+vendor/lib64/libkeymaster_messages.so:vendor/lib64/libkeymaster_messages_prebuilt.so;FIX_SONAME
+vendor/lib64/libkeymaster_portable.so:vendor/lib64/libkeymaster_portable_prebuilt.so;FIX_SONAME
+vendor/lib64/libsoft_attestation_cert.so:vendor/lib64/libsoft_attestation_cert_prebuilt.so;FIX_SONAME
+
 # NFC
 odm/bin/hw/android.hardware.nfc-service-st
 odm/etc/init/nfc-service-st.rc
@@ -1808,3 +1827,10 @@ odm/firmware/6_ringTone1_P_RTP.bin:vendor/etc/vibrator/primitive_effect_6.bin
 odm/firmware/7_ringTone2_P_RTP.bin:vendor/etc/vibrator/primitive_effect_7.bin
 odm/firmware/8_ringTone3_P_RTP.bin:vendor/etc/vibrator/primitive_effect_8.bin
 odm/firmware/9_ringTone4_P_RTP.bin:vendor/etc/vibrator/primitive_effect_9.bin
+
+# Weaver
+odm/bin/hw/android.hardware.weaver-service.thales
+odm/etc/init/android.hardware.weaver-service.thales.rc
+odm/etc/vintf/manifest/android.hardware.weaver-service.thales.xml
+odm/lib64/ese_weaver_thales.so
+odm/lib64/libjc_weaver_transport.so
